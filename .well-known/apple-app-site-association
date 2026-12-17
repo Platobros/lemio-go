@@ -9,5 +9,8 @@
         ]
       }
     ]
+  },
+  "appclips": {
+    "apps": ["25FBHRGFWD.com.lemioapp.ios.experimental.Clip"]
   }
 }
