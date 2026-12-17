@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["25FBHRGFWD.com.lemioapp.ios.experimental"],
+        "components": [
+          { "/": "/tap", "comment": "NFC tag: open Tap screen" },
+          { "/": "/tap/*", "comment": "Future variants, e.g. /tap/timer" }
+        ]
+      }
+    ]
+  }
+}
